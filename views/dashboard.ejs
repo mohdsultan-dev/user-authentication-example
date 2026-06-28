@@ -1,0 +1,23 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+</head>
+<body>
+
+    <% if(message){ %>
+        <p><%= message %></p>
+    <% } %>
+
+    <a href="/logout">Logout</a>
+
+    <h2><%= user.email %></h2>
+
+    <h3>Welcome <%= user.role %> !!!</h3>
+
+</body>
+</html>
